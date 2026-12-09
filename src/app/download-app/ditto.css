@@ -1,0 +1,23 @@
+.cn0{height:1302.08px;min-height:100vh;display:flex;position:relative;top:0px;right:0px;bottom:0px;left:0px;flex-direction:column;overflow-x:hidden;overflow-y:auto;color:var(--foreground);font-family:Inter, sans-serif;font-size:16px;font-weight:400;font-style:normal;line-height:20px;letter-spacing:normal;word-spacing:0px;text-align:start;text-transform:none;white-space:normal;word-break:normal;overflow-wrap:normal;text-indent:0px;text-shadow:none;font-variant-caps:normal;font-feature-settings:normal;list-style-position:outside;writing-mode:horizontal-tb;direction:ltr;background-color:var(--color-005)}
+
+@media (max-width: 571px) {
+.cn0{height:2439.02px}
+}
+
+@media (min-width: 572px) and (max-width: 1024px) {
+.cn0{height:1437.66px}
+}
+
+/* Stage 4 — interaction states (hover/focus + eased transitions) */
+[data-cid="n33"]{transition:0.25s}
+[data-cid="n36"]{transition:0.25s}
+[data-cid="n66"]{transition:0.25s}
+[data-cid="n83"]{transition:0.25s}
+[data-cid="n11"]:hover{box-shadow:rgba(0, 230, 118, 0.08) 0px 0px 0px 7.0947px;transform:matrix(0.994342, 0, 0, 0.994342, 0, 0)}
+[data-cid="n33"]:hover{transform:matrix(1, 0, 0, 1, 0, 0)}
+[data-cid="n36"]:hover{background-image:linear-gradient(135deg, rgb(255, 224, 51) 0%, rgb(255, 183, 0) 100%);box-shadow:rgba(255, 200, 0, 0.647) 0px 0px 29.8969px 0px;transform:matrix(1.01979, 0, 0, 1.01979, 0, -1.97938)}
+[data-cid="n66"]:hover{background-image:linear-gradient(135deg, rgb(255, 224, 51) 0%, rgb(255, 183, 0) 100%);box-shadow:rgba(255, 200, 0, 0.51) 0px 0px 24.4531px 0px;transform:matrix(1.00891, 0, 0, 1.00891, 0, -0.890613)}
+[data-cid="n83"]:hover{transform:matrix(1, 0, 0, 1, 0, 0)}
+[data-cid="n11"]:focus{box-shadow:rgba(0, 230, 118, 0.024) 0px 0px 0px 7.75337px;transform:matrix(0.998459, 0, 0, 0.998459, 0, 0)}
+[data-cid="n36"]:focus{box-shadow:rgba(255, 200, 0, 0.443) 0px 0px 21.6654px 0px;transform:matrix(1.00333, 0, 0, 1.00333, 0, -0.333085)}
+[data-cid="n66"]:focus{box-shadow:rgba(255, 200, 0, 0.404) 0px 0px 20.225px 0px;transform:matrix(1.00045, 0, 0, 1.00045, 0, -0.0449904)}
