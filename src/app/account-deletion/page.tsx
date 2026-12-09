@@ -35,13 +35,13 @@ export default function Page() {
           <div className="h-9.5 flex max-w-310 mx-auto justify-between items-center gap-3" data-cid="n3">
             <a className="h-9.5 flex items-center shrink-0 gap-[0.6rem] text-color-010 cursor-pointer" data-cid="n4" data-component="link" href="/">
               <div className="w-9.5 h-9.5 border-2 border-solid border-primary block rounded-[50%] shrink-0 overflow-hidden bg-color-002 shadow-[var(--clr-6)_0px_0px_15px_0px]" data-cid="n5">
-                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n6" data-component="image" alt="Pawan Games" src="/assets/cloned/images/03420b094205.png" />
+                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n6" data-component="image" alt="Chari Jackpot" src="/assets/cloned/images/03420b094205.png" />
               </div>
               <div className="flex flex-col" data-cid="n7">
                 <span className="block text-color-004 [font-family:Outfit,_'Russo_One',_sans-serif] text-[1.1875rem] font-black leading-[1.3125rem] tracking-[0.58px] whitespace-nowrap text-nowrap max-md:text-[0.9375rem] max-md:leading-[1.0625rem] max-md:tracking-[0.46px]" data-cid="n8">
-                  {"PAWAN "}
+                  {"CHARI "}
                   <span className="inline-block [background-clip:text] [-webkit-background-clip:text] [-webkit-text-fill-color:var(--clr-8)]" style={{ backgroundImage: "linear-gradient(135deg, var(--clr-20) 0%, var(--primary) 50%, var(--clr-21) 100%)" }} data-cid="n9">
-                    GAMES
+                    JACKPOT
                   </span>
                 </span>
                 <div className="flex items-center gap-[0.35rem] text-muted-foreground text-[0.625rem] leading-[0.8125rem]" data-cid="n10">
@@ -92,12 +92,12 @@ export default function Page() {
               </span>
             </h1>
             <p className="block mt-1 text-muted-foreground text-sm font-bold leading-4" data-cid="n50">
-              PAWAN GAMES
+              CHARI JACKPOT
             </p>
           </section>
           <article className="border border-solid border-accent block py-8 px-7 rounded-[20px] bg-color-009 [backdrop-filter:blur(20px)]" data-cid="n51">
             <p className="block mb-3 text-color-001 text-[0.9375rem] leading-[1.625rem]" data-cid="n52">
-              You can request deletion of your Pawan Games account and associated personal data at any time. This page explains how to submit that request for the website and the mobile app.
+              You can request deletion of your Chari Jackpot account and associated personal data at any time. This page explains how to submit that request for the website and the mobile app.
             </p>
             <h2 className="block mt-5 mb-2 text-primary [font-family:Outfit,_'Russo_One',_sans-serif] text-[1.0625rem] font-bold leading-[1.3125rem] tracking-[0.34px]" data-cid="n53" data-component="heading">
               How to request deletion
@@ -105,8 +105,8 @@ export default function Page() {
             <ol className="block mb-3 pl-[1.2rem] text-color-001 text-[0.9375rem] leading-[1.625rem] [list-style-type:decimal] list-outside" data-cid="n54">
               <li className="h-[1.6125rem] list-item max-md:h-[6.4625rem] md:max-lg:h-[51.7px]" data-cid="n55">
                 {"Email us from the same email address registered on your account: "}
-                <a className="inline text-primary underline cursor-pointer" data-cid="n56" data-component="link" href="mailto:verified@pawangames.com?subject=Account%20deletion%20request">
-                  verified@pawangames.com
+                <a className="inline text-primary underline cursor-pointer" data-cid="n56" data-component="link" href="mailto:verified@charijackpot.com?subject=Account%20deletion%20request">
+                  verified@charijackpot.com
                 </a>
               </li>
               <li className="h-[1.6125rem] list-item max-md:h-[51.7px]" data-cid="n57">
@@ -122,7 +122,7 @@ export default function Page() {
             <p className="h-[1.6125rem] block text-color-001 text-[0.9375rem] leading-[1.625rem] max-md:h-[51.7px]" data-cid="n60">
               {"Privacy policy: "}
               <a className="inline text-primary underline cursor-pointer" data-cid="n61" data-component="link" href="/privacy">
-                https://pawangames.com/privacy
+                https://charijackpot.com/privacy
               </a>
             </p>
           </article>

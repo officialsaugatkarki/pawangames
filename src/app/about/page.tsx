@@ -28,9 +28,9 @@ const Tile_data = [
     { text: "Fire Kirin", text2: "Dragon Boss Battles" }
 ];
 const FeatureCard2_data = [
-    { title: "Q: What makes Pawan Games the best online sweepstakes casino platform?", description: "Pawan Games is a single centralized sweepstakes portal aggregating top platforms including GameVault 777 online, Juwa 777, Vegas Sweeps, Orion Stars, Ultra Panda, and Fire Kirin. Players enjoy 24/7 instant cashouts via Cash App, Venmo, Zelle, or Crypto, alongside a guaranteed $3 freeplay signup bonus." },
-    { title: "Q: Is playing online sweepstakes casino games legal at Pawan Games?", description: "Yes! Pawan Games operates strictly under legal promotional sweepstakes laws (\"No Purchase Necessary\" model). Sweepstakes gaming is 100% legal for eligible adults aged 18+ across most US states and North American jurisdictions." },
-    { title: "Q: How do I claim my $3 freeplay bonus for GameVault 777 or Juwa?", description: "Simply register a free account on Pawan Games. In your player lobby, open the Freeplay section, choose GameVault 777 or Juwa 777, and submit an account request. Our 24/7 support team will instantly issue your freeplay login with bonus coins." },
+    { title: "Q: What makes Chari Jackpot the best online sweepstakes casino platform?", description: "Chari Jackpot is a single centralized sweepstakes portal aggregating top platforms including GameVault 777 online, Juwa 777, Vegas Sweeps, Orion Stars, Ultra Panda, and Fire Kirin. Players enjoy 24/7 instant cashouts via Cash App, Venmo, Zelle, or Crypto, alongside a guaranteed $3 freeplay signup bonus." },
+    { title: "Q: Is playing online sweepstakes casino games legal at Chari Jackpot?", description: "Yes! Chari Jackpot operates strictly under legal promotional sweepstakes laws (\"No Purchase Necessary\" model). Sweepstakes gaming is 100% legal for eligible adults aged 18+ across most US states and North American jurisdictions." },
+    { title: "Q: How do I claim my $3 freeplay bonus for GameVault 777 or Juwa?", description: "Simply register a free account on Chari Jackpot. In your player lobby, open the Freeplay section, choose GameVault 777 or Juwa 777, and submit an account request. Our 24/7 support team will instantly issue your freeplay login with bonus coins." },
     { title: "Q: How fast are 24/7 instant cashouts processed?", description: "Our dedicated finance desk works 24 hours a day, 7 days a week. Instant sweepstakes casino cashouts via Cash App, Venmo, Zelle, PayPal, or Crypto are processed within 5 to 15 minutes." }
 ];
 const NavLink_cids: string[][] = [
@@ -98,13 +98,13 @@ export default function Page() {
           <div className="h-9.5 flex max-w-310 mx-auto justify-between items-center gap-3" data-cid="n3">
             <a className="h-9.5 flex items-center shrink-0 gap-[0.6rem] text-color-010 cursor-pointer" data-cid="n4" data-component="link" href="/">
               <div className="w-9.5 h-9.5 border-2 border-solid border-primary block rounded-[50%] shrink-0 overflow-hidden bg-color-002 shadow-[var(--clr-6)_0px_0px_15px_0px]" data-cid="n5">
-                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n6" data-component="image" alt="Pawan Games" src="/assets/cloned/images/03420b094205.png" />
+                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n6" data-component="image" alt="Chari Jackpot" src="/assets/cloned/images/03420b094205.png" />
               </div>
               <div className="flex flex-col" data-cid="n7">
                 <span className="block text-color-004 [font-family:Outfit,_'Russo_One',_sans-serif] text-[1.1875rem] font-black leading-[1.3125rem] tracking-[0.58px] whitespace-nowrap text-nowrap max-md:text-[0.9375rem] max-md:leading-[1.0625rem] max-md:tracking-[0.46px]" data-cid="n8">
-                  {"PAWAN "}
+                  {"CHARI "}
                   <span className="inline-block [background-clip:text] [-webkit-background-clip:text] [-webkit-text-fill-color:var(--clr-8)]" style={{ backgroundImage: "linear-gradient(135deg, var(--clr-20) 0%, var(--primary) 50%, var(--clr-21) 100%)" }} data-cid="n9">
-                    GAMES
+                    JACKPOT
                   </span>
                 </span>
                 <div className="flex items-center gap-[0.35rem] text-muted-foreground text-[0.625rem] leading-[0.8125rem]" data-cid="n10">
@@ -154,13 +154,13 @@ export default function Page() {
               </span>
               {" — "}
               <span className="inline-block [background-clip:text] [-webkit-background-clip:text] [-webkit-text-fill-color:var(--clr-8)]" style={{ backgroundImage: "linear-gradient(135deg, var(--clr-61) 0%, var(--color-020) 50%, var(--clr-56) 100%)" }} data-cid="n50">
-                PAWAN GAMES
+                CHARI JACKPOT
               </span>
             </h1>
             <p className="h-[7.1375rem] block max-w-205 mx-auto text-color-001 text-[1.0625rem] leading-[1.8125rem] max-md:h-[16.0625rem] md:max-lg:h-[142.7px]" data-cid="n51">
               {"Welcome to "}
               <strong className="inline font-bold" data-cid="n52">
-                Pawan Games
+                Chari Jackpot
               </strong>
               {", North America's premier "}
               <strong className="inline font-bold" data-cid="n53">
@@ -175,10 +175,10 @@ export default function Page() {
           </section>
           <section className="border border-solid border-accent block mb-12 py-10 px-8 rounded-3xl bg-color-009 [backdrop-filter:blur(12px)]" data-cid="n55">
             <h2 className="block mb-4 text-primary [font-family:Outfit,_'Russo_One',_sans-serif] text-[1.625rem] font-extrabold leading-[2.0625rem] tracking-[0.51px]" data-cid="n56" data-component="heading">
-              Why Pawan Games is the #1 Choice to Play Sweepstakes Online
+              Why Chari Jackpot is the #1 Choice to Play Sweepstakes Online
             </h2>
             <p className="h-[7.0625rem] block mb-5 text-color-001 text-base leading-[1.75rem] max-md:h-[21.175rem] md:max-lg:h-[8.825rem]" data-cid="n57">
-              {"Navigating multiple sweepstakes casino websites can be frustrating. Pawan Games solves this by offering a single, unified player portal where you can "}
+              {"Navigating multiple sweepstakes casino websites can be frustrating. Chari Jackpot solves this by offering a single, unified player portal where you can "}
               <strong className="inline font-bold" data-cid="n58">
                 play GameVault online, Juwa casino, Vegas Sweeps, and Orion Stars
               </strong>
@@ -189,7 +189,7 @@ export default function Page() {
               <strong className="inline font-bold" data-cid="n60">
                 sweepstakes rules ("No Purchase Necessary")
               </strong>
-              , Pawan Games ensures complete legal compliance, transparent payout terms, 256-Bit SSL data protection, and 24/7 live human customer support for every player.
+              , Chari Jackpot ensures complete legal compliance, transparent payout terms, 256-Bit SSL data protection, and 24/7 live human customer support for every player.
             </p>
           </section>
           <section className="block mb-14" data-cid="n61">
@@ -216,7 +216,7 @@ export default function Page() {
           </section>
           <section className="border border-solid border-accent block mb-12 py-10 px-8 rounded-3xl bg-color-009" data-cid="n103">
             <h2 className="block mb-6 text-primary [font-family:Outfit,_'Russo_One',_sans-serif] text-2xl font-extrabold leading-7.5 tracking-[0.48px] text-center" data-cid="n104" data-component="heading">
-              Frequently Asked Questions About Pawan Games
+              Frequently Asked Questions About Chari Jackpot
             </h2>
             <div className="flex flex-col gap-5" data-cid="n105">
               {FeatureCard2_data.map((d, i) => <FeatureCard2 key={i} d={d} cids={FeatureCard2_cids[i]} styles={FeatureCard2_styles[i]} />)}
@@ -227,7 +227,7 @@ export default function Page() {
               {"Play Sweepstakes Online & Cash Out Instantly!"}
             </h2>
             <p className="block max-w-155 mb-6 mx-auto text-color-001 text-[0.9375rem] leading-[1.5rem]" data-cid="n120">
-              Join thousands of active players on Pawan Games today. Register in 60 seconds, claim your $3 signup freeplay bonus, and experience fast 24/7 cashouts.
+              Join thousands of active players on Chari Jackpot today. Register in 60 seconds, claim your $3 signup freeplay bonus, and experience fast 24/7 cashouts.
             </p>
             <div className="flex flex-wrap justify-center gap-4" data-cid="n121">
               <a className="flex py-[0.85rem] px-8 rounded-xl justify-center items-center gap-[0.6rem] text-color-002 [font-family:Outfit,_'Russo_One',_sans-serif] font-extrabold tracking-[0.64px] uppercase shadow-[var(--clr-6)_0px_0px_20px_0px] cursor-pointer" style={{ backgroundImage: "linear-gradient(135deg, var(--clr-12) 0%, var(--clr-13) 100%)" }} data-cid="n122" data-component="link" href="/?action=signup">

@@ -137,13 +137,13 @@ export default function ActionModals({
     onAuthSuccess(cleanName);
     setFeedback(
       mode === "login"
-        ? `Signed in as ${cleanName}. Welcome back to Pawan Games!`
+        ? `Signed in as ${cleanName}. Welcome back to Chari Jackpot!`
         : `Account created for ${cleanName}! You can now claim your $3.00 Freeplay signup bonus.`
     );
   };
 
   const handleCopyReferral = async () => {
-    const link = "https://pawangames.com/?ref=PAWANVIP";
+    const link = "https://charijackpot.com/?ref=CHARIVIP";
     try {
       await navigator.clipboard.writeText(link);
       setCopied(true);
@@ -174,9 +174,9 @@ export default function ActionModals({
             {activeModal === "freeplay" && "Claim $3.00 Freeplay Bonus"}
             {activeModal === "ledger" && "Transaction History & Ledger"}
             {activeModal === "refer" && "Refer & Earn VIP Rewards"}
-            {activeModal === "install" && "Install Pawan Games App"}
+            {activeModal === "install" && "Install Chari Jackpot App"}
             {activeModal === "offers" && "Holiday Cashout Fest Offers"}
-            {activeModal === "login" && "Log In to Pawan Games"}
+            {activeModal === "login" && "Log In to Chari Jackpot"}
             {activeModal === "signup" && "Sign Up & Claim $3 Freeplay"}
             {activeModal === "play" && `Play ${gameName}`}
           </h2>
@@ -426,7 +426,7 @@ export default function ActionModals({
                 <input
                   type="text"
                   readOnly
-                  value="https://pawangames.com/?ref=PAWANVIP"
+                  value="https://charijackpot.com/?ref=CHARIVIP"
                   className="flex-1 bg-transparent text-xs text-color-020 font-mono focus:outline-none"
                 />
                 <button
@@ -445,7 +445,7 @@ export default function ActionModals({
               <div className="p-3.5 rounded-xl border border-border bg-[#0c1228] space-y-2">
                 <div className="font-bold text-sm text-color-004">Android APK Download</div>
                 <p className="text-xs text-muted-foreground">
-                  Download the official Pawan Games APK or view full installation steps on our Download App page.
+                  Download the official Chari Jackpot APK or view full installation steps on our Download App page.
                 </p>
                 <a
                   href="/download-app"
@@ -458,7 +458,7 @@ export default function ActionModals({
               <div className="p-3.5 rounded-xl border border-border bg-[#0c1228] space-y-1.5">
                 <div className="font-bold text-sm text-color-004">iOS Safari PWA Setup</div>
                 <p className="text-xs text-muted-foreground">
-                  1. Open Pawan Games in Safari → 2. Tap Share → 3. Tap &ldquo;Add to Home Screen&rdquo;.
+                  1. Open Chari Jackpot in Safari → 2. Tap Share → 3. Tap &ldquo;Add to Home Screen&rdquo;.
                 </p>
               </div>
             </div>
@@ -594,7 +594,7 @@ export default function ActionModals({
                 type="button"
                 onClick={() => {
                   onClose();
-                  window.dispatchEvent(new Event("pawan:open-chat"));
+                  window.dispatchEvent(new Event("chari:open-chat"));
                 }}
                 className="w-full py-2.5 px-3 rounded-xl border border-color-020/50 bg-color-053 text-color-020 text-xs font-black uppercase cursor-pointer"
               >

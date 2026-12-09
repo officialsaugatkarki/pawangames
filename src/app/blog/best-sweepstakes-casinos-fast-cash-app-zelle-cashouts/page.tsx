@@ -18,8 +18,8 @@ const ListRow_data = [
     { text: "Enter Your Details:", text2: " Input your registered Cashtag ($Cashtag) or Zelle email/phone number. Double-check accuracy to prevent transfer routing delays." }
 ];
 const FeatureCard_data = [
-    { title: "Q1:", title2: "How fast are Cash App payouts on Pawan Games?", text: "Pawan Games operates a 24/7 finance desk. Standard Cash App and Zelle redemptions are approved and transferred directly to your account within 5 to 15 minutes." },
-    { title: "Q2:", title2: "What is the minimum cashout amount on Pawan Games?", text: "The minimum withdrawal limit is just $5.00 to $25.00 depending on your active payment gateway. Check your lobby dashboard for live gateway minimums." },
+    { title: "Q1:", title2: "How fast are Cash App payouts on Chari Jackpot?", text: "Chari Jackpot operates a 24/7 finance desk. Standard Cash App and Zelle redemptions are approved and transferred directly to your account within 5 to 15 minutes." },
+    { title: "Q2:", title2: "What is the minimum cashout amount on Chari Jackpot?", text: "The minimum withdrawal limit is just $5.00 to $25.00 depending on your active payment gateway. Check your lobby dashboard for live gateway minimums." },
     { title: "Q3:", title2: "Can I cash out using my $3 freeplay registration bonus?", text: "Yes! Once you fulfill the basic promotional playthrough requirement using your $3 freeplay bonus on GameVault or Juwa, your winnings can be redeemed directly to your Cash App or Zelle account." }
 ];
 const NavLink_cids: string[][] = [
@@ -62,13 +62,13 @@ export default function Page() {
           <div className="h-9.5 flex max-w-310 mx-auto justify-between items-center gap-3" data-cid="n3">
             <a className="h-9.5 flex items-center shrink-0 gap-[0.6rem] text-color-010 cursor-pointer" data-cid="n4" data-component="link" href="/">
               <div className="w-9.5 h-9.5 border-2 border-solid border-primary block rounded-[50%] shrink-0 overflow-hidden bg-color-002 shadow-[var(--clr-6)_0px_0px_15px_0px]" data-cid="n5">
-                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n6" data-component="image" alt="Pawan Games" src="/assets/cloned/images/03420b094205.png" />
+                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n6" data-component="image" alt="Chari Jackpot" src="/assets/cloned/images/03420b094205.png" />
               </div>
               <div className="flex flex-col" data-cid="n7">
                 <span className="block text-color-004 [font-family:Outfit,_'Russo_One',_sans-serif] text-[1.1875rem] font-black leading-[1.3125rem] tracking-[0.58px] whitespace-nowrap text-nowrap max-md:text-[0.9375rem] max-md:leading-[1.0625rem] max-md:tracking-[0.46px]" data-cid="n8">
-                  {"PAWAN "}
+                  {"CHARI "}
                   <span className="inline-block [background-clip:text] [-webkit-background-clip:text] [-webkit-text-fill-color:var(--clr-8)]" style={{ backgroundImage: "linear-gradient(135deg, var(--clr-20) 0%, var(--primary) 50%, var(--clr-21) 100%)" }} data-cid="n9">
-                    GAMES
+                    JACKPOT
                   </span>
                 </span>
                 <div className="flex items-center gap-[0.35rem] text-muted-foreground text-[0.625rem] leading-[0.8125rem]" data-cid="n10">
@@ -139,10 +139,10 @@ export default function Page() {
               </div>
               <div className="h-8 block" data-cid="n59">
                 <div className="block text-color-004 text-sm font-bold leading-[1.0625rem] whitespace-nowrap" data-cid="n60">
-                  Pawan Games Finance Desk
+                  Chari Jackpot Finance Desk
                 </div>
                 <div className="block text-muted-foreground text-xs leading-[0.9375rem]" data-cid="n61">
-                  Pawan Games Official Guide
+                  Chari Jackpot Official Guide
                 </div>
               </div>
             </div>
@@ -153,7 +153,7 @@ export default function Page() {
               <p className="h-[155.5px] border-l-[3px] border-solid border-l-primary block mb-6 pl-4 text-color-004 text-[1.0625rem] font-medium leading-[1.9375rem] max-md:h-[435.3px] md:max-lg:h-[11.6625rem]" data-cid="n65">
                 {"In the fast-evolving world of online sweepstakes gaming, nothing matters more to players than rapid, secure, and hassle-free cashouts. While traditional online casinos often make players wait 3 to 7 business days for banking wire approvals, modern platforms like "}
                 <strong className="inline font-bold" data-cid="n66">
-                  Pawan Games
+                  Chari Jackpot
                 </strong>
                 {" have revolutionized the industry by offering 24/7 instant cashouts through "}
                 <strong className="inline font-bold" data-cid="n67">
@@ -199,7 +199,7 @@ export default function Page() {
               </h2>
               {" "}
               <p className="block mb-[1.1rem] text-color-001" data-cid="n77">
-                Here is how the most popular sweepstakes payment gateways stack up on Pawan Games:
+                Here is how the most popular sweepstakes payment gateways stack up on Chari Jackpot:
               </p>
               {" "}
               <ul className="block mb-5 ml-[1.4rem] text-color-001 [list-style-type:disc] list-outside" data-cid="n78">
@@ -243,7 +243,7 @@ export default function Page() {
                 </h3>
                 {" "}
                 <p className="block mb-5 text-[0.9375rem] leading-[1.6875rem]" data-cid="n91">
-                  Create your free Pawan Games account today, claim your $3 freeplay signup bonus, and enjoy 24/7 lightning cashouts.
+                  Create your free Chari Jackpot account today, claim your $3 freeplay signup bonus, and enjoy 24/7 lightning cashouts.
                 </p>
                 {" "}
                 <a className="inline-block py-[0.8rem] px-[1.8rem] rounded-[30px] text-color-002 font-black tracking-[0.8px] uppercase shadow-[var(--clr-84)_0px_0px_20px_0px] cursor-pointer" style={{ backgroundImage: "linear-gradient(135deg, var(--color-021) 0%, var(--clr-46) 100%)" }} data-cid="n92" data-component="link" href="/?action=signup">
@@ -253,11 +253,11 @@ export default function Page() {
               </div>
               {" "}
               <h2 className="block mt-[1.8rem] mb-[0.8rem] text-primary [font-family:Outfit,_'Russo_One',_sans-serif] text-[1.375rem] font-extrabold leading-[1.875rem] tracking-[0.45px]" data-cid="n93" data-component="heading">
-                How to Request a Cashout on Pawan Games (Step-by-Step)
+                How to Request a Cashout on Chari Jackpot (Step-by-Step)
               </h2>
               {" "}
               <p className="block mb-[1.1rem] text-color-001" data-cid="n94">
-                Redeeming your sweepstakes winnings into real cash on Pawan Games takes less than 2 minutes:
+                Redeeming your sweepstakes winnings into real cash on Chari Jackpot takes less than 2 minutes:
               </p>
               {" "}
               <ol className="block mb-5 ml-[1.4rem] text-color-001 [list-style-type:decimal] list-outside" data-cid="n95">
@@ -281,7 +281,7 @@ export default function Page() {
               <p className="h-[5.4rem] block mb-[1.1rem] text-color-001 max-md:h-[16.2rem] md:max-lg:h-[7.2rem]" data-cid="n106">
                 {"Did you know you can manage all your game balances and instant withdrawals directly from your mobile smartphone? You can "}
                 <a className="inline text-color-010 underline cursor-pointer" data-cid="n107" data-component="link" href="/download-app">
-                  download the official Pawan Games Android APK
+                  download the official Chari Jackpot Android APK
                 </a>
                 {" or install the iOS Progressive Web App for a smooth, 1-tap full-screen experience with instant push notifications."}
               </p>
@@ -349,7 +349,7 @@ export default function Page() {
                   {"Freeplay & Bonuses"}
                 </span>
                 <h3 className="block mt-[0.4rem] mb-2 text-color-004 [font-family:Outfit,_'Russo_One',_sans-serif] font-extrabold tracking-[0.32px]" data-cid="n146" data-component="heading">
-                  {"How to Claim Freeplay Bonuses & Cash Out Instantly on Pawan Games"}
+                  {"How to Claim Freeplay Bonuses & Cash Out Instantly on Chari Jackpot"}
                 </h3>
                 <a className="inline text-primary text-sm font-bold leading-4 cursor-pointer" data-cid="n147" data-component="link" href="/blog/best-sweepstakes-casinos-fast-cash-app-zelle-cashouts">
                   Read Guide →

@@ -9,6 +9,8 @@ import MediaCard, { type MediaCardData } from "./components/media-card";
 import Tile4 from "./components/tile4";
 import Tile5 from "./components/tile5";
 import ActionModals, { type LedgerEntry, type ModalKind } from "./components/action-modals";
+import CashoutProofs from "./components/cashout-proofs";
+import WelcomePopups from "./components/welcome-popups";
 const Tile_data = [
     { label: " LOBBY" },
     { label: " DEPOSIT" },
@@ -21,7 +23,10 @@ const Tile2_data = [
     { text: "ric***08", text2: "+$180.00", text3: "Ultra Panda", text4: "18m ago" },
     { text: "chr***84", text2: "+$60.00", text3: "Golden Dragon", text4: "21m ago" },
     { text: "kat***25", text2: "+$410.00", text3: "V-Power", text4: "24m ago" },
-    { text: "ste***66", text2: "+$115.00", text3: "Kraken", text4: "27m ago" }
+    { text: "ste***66", text2: "+$115.00", text3: "Kraken", text4: "27m ago" },
+    { text: "mar***19", text2: "+$240.00", text3: "Fire Kirin", text4: "31m ago" },
+    { text: "tia***92", text2: "+$154.00", text3: "Orion Star", text4: "35m ago" },
+    { text: "jos***51", text2: "+$310.00", text3: "Milkyway", text4: "42m ago" }
 ];
 const Tile3_data = [
     { imgSrc: "/assets/cloned/images/48a8d2a28f9c.jpg" },
@@ -260,7 +265,7 @@ export default function Page() {
 
   const openSupportChat = () => {
     setSidebarOpen(false);
-    window.dispatchEvent(new Event("pawan:open-chat"));
+    window.dispatchEvent(new Event("chari:open-chat"));
   };
 
   const currentSlide = HERO_SLIDES[heroSlide] ?? HERO_SLIDES[0];
@@ -344,13 +349,13 @@ export default function Page() {
           <div className="h-[3.2875rem] border-b border-solid border-b-color-054 flex mb-1 pb-[0.85rem] justify-between items-center" data-cid="n26">
             <div onClick={goToLobby} className="h-9.5 flex items-center gap-[0.65rem] cursor-pointer" data-cid="n27" data-component="button" role="button">
               <div className="w-9.5 h-9.5 border-2 border-solid border-primary block rounded-[50%] shrink-0 overflow-hidden bg-color-002 shadow-[var(--clr-6)_0px_0px_14px_0px]" data-cid="n28">
-                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n29" data-component="image" alt="Pawan Games" src="/assets/cloned/images/03420b094205.png" />
+                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n29" data-component="image" alt="Chari Jackpot" src="/assets/cloned/images/03420b094205.png" />
               </div>
               <div className="h-[30.5px] flex flex-col" data-cid="n30">
                 <span className="block text-color-004 [font-family:Outfit,_'Russo_One',_sans-serif] text-[1.0625rem] font-black leading-[1.1875rem] tracking-[0.5px]" data-cid="n31">
-                  {"PAWAN "}
+                  {"CHARI "}
                   <span className="inline text-primary" data-cid="n32">
-                    GAMES
+                    JACKPOT
                   </span>
                 </span>
                 <span className="block text-muted-foreground text-[0.625rem] font-bold leading-3 tracking-[1.19px]" data-cid="n33">
@@ -443,7 +448,7 @@ export default function Page() {
                 </div>
                 <div className="h-7.5 block" data-cid="n72">
                   <div className="block text-color-004 text-[0.8125rem] font-extrabold leading-4" data-cid="n73">
-                    Pawan Games App
+                    Chari Jackpot App
                   </div>
                   <div className="block text-muted-foreground text-[0.6875rem] leading-3.5 whitespace-nowrap" data-cid="n74">
                     Install APK on your device
@@ -473,13 +478,13 @@ export default function Page() {
                 </button>
                 <div onClick={goToLobby} className="hidden min-w-0 items-center shrink-0 gap-[0.6rem] cursor-pointer max-lg:flex" data-cid="n88">
                   <div className="w-9.5 h-9.5 border-2 border-solid border-primary block rounded-[50%] shrink-0 overflow-hidden bg-color-002 shadow-[var(--clr-6)_0px_0px_15px_0px]" data-cid="n89">
-                    <img className="w-full h-full inline overflow-clip object-contain max-lg:h-8.5" data-cid="n90" alt="Pawan Games" src="/assets/cloned/images/03420b094205.png" />
+                    <img className="w-full h-full inline overflow-clip object-contain max-lg:h-8.5" data-cid="n90" alt="Chari Jackpot" src="/assets/cloned/images/03420b094205.png" />
                   </div>
                   <div className="flex flex-col" data-cid="n91">
                     <span className="block min-w-0 text-color-004 [font-family:Outfit,_'Russo_One',_sans-serif] text-xl font-black leading-5.5 tracking-[0.6px] whitespace-nowrap text-nowrap max-md:text-[0.9375rem] max-md:leading-[1.0625rem] max-md:tracking-[0.46px]" data-cid="n92">
-                      {"PAWAN "}
+                      {"CHARI "}
                       <span className="inline-block [background-clip:text] [-webkit-background-clip:text] [-webkit-text-fill-color:var(--clr-8)]" style={{ backgroundImage: "linear-gradient(135deg, var(--clr-20) 0%, var(--primary) 50%, var(--clr-21) 100%)" }} data-cid="n93">
-                        GAMES
+                    JACKPOT
                       </span>
                     </span>
                     <div className="flex min-w-0 items-center gap-[0.35rem] text-muted-foreground text-[0.6875rem] leading-3.5 max-md:hidden" data-cid="n94">
@@ -564,7 +569,14 @@ export default function Page() {
                       <div className="w-max h-[3.375rem] flex gap-[0.85rem] pr-[0.85rem] will-change-transform [animation-name:marqueeLoop] [animation-duration:28s] [animation-timing-function:linear] [animation-iteration-count:infinite] hover:[animation-play-state:paused]" data-cid="n134">
                         {[...Tile2_data, ...Tile2_data].map((d, idx) => {
                           const i = idx % Tile2_data.length;
-                          return <Tile2 key={`${idx}-${d.text}`} d={d} cids={Tile2_cids[i]} styles={Tile2_styles[i]} />;
+                          return (
+                            <Tile2
+                              key={`${idx}-${d.text}`}
+                              d={d}
+                              cids={Tile2_cids[i % Tile2_cids.length]}
+                              styles={Tile2_styles[i % Tile2_styles.length]}
+                            />
+                          );
                         })}
                       </div>
                     </div>
@@ -791,6 +803,7 @@ export default function Page() {
                       </div>
                     )}
                   </div>
+                  <CashoutProofs />
                   <section className="flex mt-10 mb-8 flex-col gap-[0.85rem]" data-cid="n611">
                     <div className="flex px-2 flex-wrap justify-between items-center gap-2" data-cid="n612">
                       <div className="flex items-center gap-[0.65rem]" data-cid="n613">
@@ -863,6 +876,7 @@ export default function Page() {
           </button>
         </nav>
       </div>
+      <WelcomePopups onClaimBonus={() => openModal("deposit")} />
       <ActionModals
         activeModal={activeModal}
         onClose={() => setActiveModal(null)}

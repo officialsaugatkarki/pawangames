@@ -19,11 +19,11 @@ const FeatureCard_data = [
     { text: "4", title: "Instant 24/7 Cashout", description: "Submit cashout redeem requests anytime — our finance team pays out 24/7." }
 ];
 const FeatureCard2_data = [
-    { title: "Q: How does instant sweepstakes casino cashout work on Pawan Games?", description: "Pawan Games operates as a central portal for top sweepstakes platforms like GameVault 777, Juwa, and Vegas Sweeps. Players register a free account, request game logins, load coins using fast payment gateways (Cash App, Zelle, Venmo, Crypto), and request instant 24/7 cashout redemptions whenever they win." },
-    { title: "Q: How do I claim the $3 Freeplay signup bonus?", description: "Simply register a new account on Pawan Games. Once logged in, go to the Freeplay section in your lobby, choose your preferred game platform (e.g. GameVault 777 or Juwa), and submit a request. Our 24/7 support team will generate your login credentials with $3 free bonus credits!" },
+    { title: "Q: How does instant sweepstakes casino cashout work on Chari Jackpot?", description: "Chari Jackpot operates as a central portal for top sweepstakes platforms like GameVault 777, Juwa, and Vegas Sweeps. Players register a free account, request game logins, load coins using fast payment gateways (Cash App, Zelle, Venmo, Crypto), and request instant 24/7 cashout redemptions whenever they win." },
+    { title: "Q: How do I claim the $3 Freeplay signup bonus?", description: "Simply register a new account on Chari Jackpot. Once logged in, go to the Freeplay section in your lobby, choose your preferred game platform (e.g. GameVault 777 or Juwa), and submit a request. Our 24/7 support team will generate your login credentials with $3 free bonus credits!" },
     { title: "Q: What payment methods are supported for 24/7 instant cashouts?", description: "We support instant transactions via Cash App, Venmo, Zelle, PayPal, Apple Pay, and Cryptocurrency (Bitcoin/USDT). Cashout requests are processed 24/7 by our finance team within 5 to 15 minutes." },
-    { title: "Q: Is Pawan Games legal to play in North America?", description: "Yes! Pawan Games operates under legal promotional sweepstakes structures (\"No Purchase Necessary\" model). Sweepstakes gaming is legal for adults aged 18+ across eligible US states and regions." },
-    { title: "Q: Can I play GameVault 777 and Juwa on my mobile phone?", description: "Yes! You can play directly in your mobile browser, install our Android APK file (pawan-games.apk), or add our iOS Progressive Web App (PWA) to your iPhone home screen for a 1-tap full-screen experience." }
+    { title: "Q: Is Chari Jackpot legal to play in North America?", description: "Yes! Chari Jackpot operates under legal promotional sweepstakes structures (\"No Purchase Necessary\" model). Sweepstakes gaming is legal for adults aged 18+ across eligible US states and regions." },
+    { title: "Q: Can I play GameVault 777 and Juwa on my mobile phone?", description: "Yes! You can play directly in your mobile browser, install our Android APK file (chari-jackpot.apk), or add our iOS Progressive Web App (PWA) to your iPhone home screen for a 1-tap full-screen experience." }
 ];
 const NavLink_cids: string[][] = [
     ["n14", "n15", "n16"],
@@ -70,13 +70,13 @@ export default function Page() {
           <div className="h-9.5 flex max-w-310 mx-auto justify-between items-center gap-3" data-cid="n3">
             <a className="h-9.5 flex items-center shrink-0 gap-[0.6rem] text-color-010 cursor-pointer" data-cid="n4" data-component="link" href="/">
               <div className="w-9.5 h-9.5 border-2 border-solid border-primary block rounded-[50%] shrink-0 overflow-hidden bg-color-002 shadow-[var(--clr-6)_0px_0px_15px_0px]" data-cid="n5">
-                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n6" data-component="image" alt="Pawan Games" src="/assets/cloned/images/03420b094205.png" />
+                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n6" data-component="image" alt="Chari Jackpot" src="/assets/cloned/images/03420b094205.png" />
               </div>
               <div className="flex flex-col" data-cid="n7">
                 <span className="block text-color-004 [font-family:Outfit,_'Russo_One',_sans-serif] text-[1.1875rem] font-black leading-[1.3125rem] tracking-[0.58px] whitespace-nowrap text-nowrap max-md:text-[0.9375rem] max-md:leading-[1.0625rem] max-md:tracking-[0.46px]" data-cid="n8">
-                  {"PAWAN "}
+                  {"CHARI "}
                   <span className="inline-block [background-clip:text] [-webkit-background-clip:text] [-webkit-text-fill-color:var(--clr-8)]" style={{ backgroundImage: "linear-gradient(135deg, var(--clr-20) 0%, var(--primary) 50%, var(--clr-21) 100%)" }} data-cid="n9">
-                    GAMES
+                    JACKPOT
                   </span>
                 </span>
                 <div className="flex items-center gap-[0.35rem] text-muted-foreground text-[0.625rem] leading-[0.8125rem]" data-cid="n10">
@@ -130,7 +130,7 @@ export default function Page() {
               </span>
             </h1>
             <p className="block max-w-170 mx-auto text-color-001 text-base leading-[1.5625rem]" data-cid="n51">
-              Everything you need to know about creating an account, claiming your $3 signup freeplay, loading coins via Cash App, and cashing out instant winnings 24/7 on Pawan Games.
+              Everything you need to know about creating an account, claiming your $3 signup freeplay, loading coins via Cash App, and cashing out instant winnings 24/7 on Chari Jackpot.
             </p>
           </section>
           <section className="border border-solid border-accent block mb-12 py-10 px-8 rounded-3xl bg-color-009 [backdrop-filter:blur(12px)]" data-cid="n52">

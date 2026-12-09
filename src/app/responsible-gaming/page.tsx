@@ -66,13 +66,13 @@ export default function Page() {
           <div className="h-9.5 flex max-w-310 mx-auto justify-between items-center gap-3" data-cid="n3">
             <a className="h-9.5 flex items-center shrink-0 gap-[0.6rem] text-color-010 cursor-pointer" data-cid="n4" data-component="link" href="/">
               <div className="w-9.5 h-9.5 border-2 border-solid border-primary block rounded-[50%] shrink-0 overflow-hidden bg-color-002 shadow-[var(--clr-6)_0px_0px_15px_0px]" data-cid="n5">
-                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n6" data-component="image" alt="Pawan Games" src="/assets/cloned/images/03420b094205.png" />
+                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n6" data-component="image" alt="Chari Jackpot" src="/assets/cloned/images/03420b094205.png" />
               </div>
               <div className="flex flex-col" data-cid="n7">
                 <span className="block text-color-004 [font-family:Outfit,_'Russo_One',_sans-serif] text-[1.1875rem] font-black leading-[1.3125rem] tracking-[0.58px] whitespace-nowrap text-nowrap max-md:text-[0.9375rem] max-md:leading-[1.0625rem] max-md:tracking-[0.46px]" data-cid="n8">
-                  {"PAWAN "}
+                  {"CHARI "}
                   <span className="inline-block [background-clip:text] [-webkit-background-clip:text] [-webkit-text-fill-color:var(--clr-8)]" style={{ backgroundImage: "linear-gradient(135deg, var(--clr-20) 0%, var(--primary) 50%, var(--clr-21) 100%)" }} data-cid="n9">
-                    GAMES
+                    JACKPOT
                   </span>
                 </span>
                 <div className="flex items-center gap-[0.35rem] text-muted-foreground text-[0.625rem] leading-[0.8125rem]" data-cid="n10">
@@ -126,7 +126,7 @@ export default function Page() {
               </span>
             </h1>
             <p className="block max-w-170 mx-auto text-color-001 text-[0.9375rem] leading-[1.5rem]" data-cid="n51">
-              At Pawan Games, we prioritize player safety and responsible entertainment. We want all players to enjoy sweepstakes games in a secure, transparent, and controlled environment.
+              At Chari Jackpot, we prioritize player safety and responsible entertainment. We want all players to enjoy sweepstakes games in a secure, transparent, and controlled environment.
             </p>
           </section>
           <section className="border border-solid border-accent block mb-10 py-10 px-8 rounded-3xl bg-color-009 [backdrop-filter:blur(12px)]" data-cid="n52">
@@ -161,10 +161,10 @@ export default function Page() {
             <div className="flex flex-col gap-5" data-cid="n77">
               <div className="border-b border-solid border-b-border block pb-4" data-cid="n78">
                 <h3 className="block mb-[0.4rem] text-primary [font-family:Outfit,_'Russo_One',_sans-serif] text-[1rem] font-bold tracking-[0.33px]" data-cid="n79" data-component="heading">
-                  Q: What is Pawan Games’s age restriction policy?
+                  Q: What is Chari Jackpot’s age restriction policy?
                 </h3>
                 <p className="block text-color-001 text-sm leading-[1.4375rem]" data-cid="n80">
-                  Pawan Games strictly enforces a minimum age requirement of 18 years old (or legal age of majority in your jurisdiction). Account registration by anyone under 18 is strictly prohibited.
+                  Chari Jackpot strictly enforces a minimum age requirement of 18 years old (or legal age of majority in your jurisdiction). Account registration by anyone under 18 is strictly prohibited.
                 </p>
               </div>
               <div className="border-b border-solid border-b-border block pb-4" data-cid="n81">
@@ -172,7 +172,7 @@ export default function Page() {
                   Q: How can I request self-exclusion or a temporary account break?
                 </h3>
                 <p className="block text-color-001 text-sm leading-[1.4375rem]" data-cid="n83">
-                  If you wish to take a temporary break or permanently exclude yourself from gaming, contact verified@pawangames.com or message 24/7 live support in your lobby. Our staff will immediately lock your account upon request.
+                  If you wish to take a temporary break or permanently exclude yourself from gaming, contact verified@charijackpot.com or message 24/7 live support in your lobby. Our staff will immediately lock your account upon request.
                 </p>
               </div>
               <div className="block pb-4" data-cid="n84">

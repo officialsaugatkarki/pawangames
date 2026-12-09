@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "Pawan Games",
-  "short_name": "Pawan Games",
+  "name": "Chari Jackpot",
+  "short_name": "Chari Jackpot",
   "description": "Premium Casino Gaming Entry Portal",
   "start_url": "/login?source=pwa",
   "scope": "/",

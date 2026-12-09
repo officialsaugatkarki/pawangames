@@ -18,8 +18,8 @@ const ListRow_data = [
     { text: "Alternative Method of Entry (AMOE):", text2: " Players may request free sweepstakes coins by sending a written mail-in request to our operational address as specified in our sweepstakes rules." }
 ];
 const FeatureCard_data = [
-    { title: "Q: Do I have to pay money to play sweepstakes games?", description: "No! Pawan Games operates under a strict \"No Purchase Necessary\" promotional sweepstakes model. Players can claim $3 signup freeplay, daily login coins, or send a free mail-in entry request (AMOE)." },
-    { title: "Q: What is the age requirement to play on Pawan Games?", description: "Players must be at least 18 years of age (or legal age of majority in your jurisdiction). Account registration by individuals under 18 is strictly prohibited." },
+    { title: "Q: Do I have to pay money to play sweepstakes games?", description: "No! Chari Jackpot operates under a strict \"No Purchase Necessary\" promotional sweepstakes model. Players can claim $3 signup freeplay, daily login coins, or send a free mail-in entry request (AMOE)." },
+    { title: "Q: What is the age requirement to play on Chari Jackpot?", description: "Players must be at least 18 years of age (or legal age of majority in your jurisdiction). Account registration by individuals under 18 is strictly prohibited." },
     { title: "Q: What is the difference between Gold Coins and Sweepstakes Coins?", description: "Gold Coins are for non-redeemable fun play. Sweepstakes Coins are promotional credits earned during gameplay that can be redeemed for cashout payouts once minimum threshold requirements are met." },
     { title: "Q: Can a player create multiple accounts?", description: "No. Players are strictly limited to one (1) account per person. Creating duplicate accounts to exploit freeplay bonuses results in immediate permanent account termination." }
 ];
@@ -70,13 +70,13 @@ export default function Page() {
           <div className="h-9.5 flex max-w-310 mx-auto justify-between items-center gap-3" data-cid="n3">
             <a className="h-9.5 flex items-center shrink-0 gap-[0.6rem] text-color-010 cursor-pointer" data-cid="n4" data-component="link" href="/">
               <div className="w-9.5 h-9.5 border-2 border-solid border-primary block rounded-[50%] shrink-0 overflow-hidden bg-color-002 shadow-[var(--clr-6)_0px_0px_15px_0px]" data-cid="n5">
-                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n6" data-component="image" alt="Pawan Games" src="/assets/cloned/images/03420b094205.png" />
+                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n6" data-component="image" alt="Chari Jackpot" src="/assets/cloned/images/03420b094205.png" />
               </div>
               <div className="flex flex-col" data-cid="n7">
                 <span className="block text-color-004 [font-family:Outfit,_'Russo_One',_sans-serif] text-[1.1875rem] font-black leading-[1.3125rem] tracking-[0.58px] whitespace-nowrap text-nowrap max-md:text-[0.9375rem] max-md:leading-[1.0625rem] max-md:tracking-[0.46px]" data-cid="n8">
-                  {"PAWAN "}
+                  {"CHARI "}
                   <span className="inline-block [background-clip:text] [-webkit-background-clip:text] [-webkit-text-fill-color:var(--clr-8)]" style={{ backgroundImage: "linear-gradient(135deg, var(--clr-20) 0%, var(--primary) 50%, var(--clr-21) 100%)" }} data-cid="n9">
-                    GAMES
+                    JACKPOT
                   </span>
                 </span>
                 <div className="flex items-center gap-[0.35rem] text-muted-foreground text-[0.625rem] leading-[0.8125rem]" data-cid="n10">
@@ -135,7 +135,7 @@ export default function Page() {
           </section>
           <div className="border border-solid border-color-050 block mb-10 py-5 px-6 rounded-2xl bg-clr-82" data-cid="n52">
             <p className="block text-color-021 text-[0.9375rem] font-semibold leading-[1.5rem]" data-cid="n53">
-              ⚠️ IMPORTANT NOTICE: PLEASE READ THESE TERMS CAREFULLY. PAWAN GAMES OPERATES AS A SWEEPSTAKES PLATFORM UNDER A "NO PURCHASE NECESSARY" MODEL. BY CREATING AN ACCOUNT OR USING OUR SERVICES, YOU AGREE TO BE BOUND BY ALL TERMS AND CONDITIONS LISTED BELOW.
+              ⚠️ IMPORTANT NOTICE: PLEASE READ THESE TERMS CAREFULLY. CHARI JACKPOT OPERATES AS A SWEEPSTAKES PLATFORM UNDER A "NO PURCHASE NECESSARY" MODEL. BY CREATING AN ACCOUNT OR USING OUR SERVICES, YOU AGREE TO BE BOUND BY ALL TERMS AND CONDITIONS LISTED BELOW.
             </p>
           </div>
           <article className="border border-solid border-accent block mb-12 py-10 px-8 rounded-3xl text-color-001 text-[0.9375rem] leading-[1.6875rem] bg-color-009 [backdrop-filter:blur(12px)]" data-cid="n54">
@@ -146,7 +146,7 @@ export default function Page() {
               <p className="h-[5.1875rem] block mb-3 max-md:h-[219.9px]" data-cid="n57">
                 By accessing or using the website (
                 <code className="inline [font-family:monospace]" data-cid="n58">
-                  pawangames.com
+                  charijackpot.com
                 </code>
                 {"), mobile applications, or player lobby, you confirm that you are at least "}
                 <strong className="inline font-bold" data-cid="n59">
@@ -155,7 +155,7 @@ export default function Page() {
                 {" (or the legal age of majority in your jurisdiction) and possess the full legal authority to enter into this agreement."}
               </p>
               <p className="block" data-cid="n60">
-                Access to Pawan Games is void where prohibited by state, provincial, or local laws. It is your sole responsibility to ensure that your participation in online sweepstakes gaming complies with all applicable local statutes.
+                Access to Chari Jackpot is void where prohibited by state, provincial, or local laws. It is your sole responsibility to ensure that your participation in online sweepstakes gaming complies with all applicable local statutes.
               </p>
             </section>
             <section className="block mb-8" data-cid="n61">
@@ -163,7 +163,7 @@ export default function Page() {
                 {"2. Sweepstakes Model & \"No Purchase Necessary\" Policy"}
               </h2>
               <p className="h-[54.7px] block mb-3 max-md:h-[8.55rem]" data-cid="n63">
-                {"Pawan Games is a promotional sweepstakes gaming platform. "}
+                {"Chari Jackpot is a promotional sweepstakes gaming platform. "}
                 <strong className="inline font-bold" data-cid="n64">
                   NO PURCHASE IS EVER NECESSARY
                 </strong>
@@ -182,7 +182,7 @@ export default function Page() {
                 <strong className="inline font-bold" data-cid="n75">
                   one (1) account
                 </strong>
-                {" across the Pawan Games network."}
+                {" across the Chari Jackpot network."}
               </p>
               <p className="block" data-cid="n76">
                 Creating multiple accounts, using false identities, or attempting to exploit freeplay signup bonuses across duplicate accounts will result in immediate permanent account termination and forfeiture of all accumulated balances.
@@ -210,7 +210,7 @@ export default function Page() {
                 </li>
               </ul>
               <p className="block" data-cid="n85">
-                Cashout redemptions are processed 24/7 via authorized payment services (Cash App, Venmo, Zelle, PayPal, Crypto). Pawan Games reserves the right to verify player identity (KYC) prior to executing cashout redemptions.
+                Cashout redemptions are processed 24/7 via authorized payment services (Cash App, Venmo, Zelle, PayPal, Crypto). Chari Jackpot reserves the right to verify player identity (KYC) prior to executing cashout redemptions.
               </p>
             </section>
             <section className="block mb-8" data-cid="n86">
@@ -221,7 +221,7 @@ export default function Page() {
                 Players are strictly prohibited from engaging in automated bot play, exploits, software manipulation, chargeback fraud, or abusive behavior towards support staff.
               </p>
               <p className="block" data-cid="n89">
-                Pawan Games utilizes automated risk mitigation and fraud detection algorithms. Any suspicious transaction or irregular gameplay will trigger account audit and suspension pending review.
+                Chari Jackpot utilizes automated risk mitigation and fraud detection algorithms. Any suspicious transaction or irregular gameplay will trigger account audit and suspension pending review.
               </p>
             </section>
             <section className="block" data-cid="n90">
@@ -230,8 +230,8 @@ export default function Page() {
               </h2>
               <p className="h-[54.7px] block max-md:h-[6.8375rem]" data-cid="n92">
                 {"For questions regarding these Terms or to resolve billing disputes, contact our compliance department at "}
-                <a className="inline text-color-021 font-bold underline cursor-pointer" data-cid="n93" data-component="link" href="mailto:verified@pawangames.com">
-                  verified@pawangames.com
+                <a className="inline text-color-021 font-bold underline cursor-pointer" data-cid="n93" data-component="link" href="mailto:verified@charijackpot.com">
+                  verified@charijackpot.com
                 </a>
                 .
               </p>

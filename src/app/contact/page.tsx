@@ -35,13 +35,13 @@ export default function Page() {
           <div className="h-9.5 flex max-w-310 mx-auto justify-between items-center gap-3" data-cid="n3">
             <a className="h-9.5 flex items-center shrink-0 gap-[0.6rem] text-color-010 cursor-pointer" data-cid="n4" data-component="link" href="/">
               <div className="w-9.5 h-9.5 border-2 border-solid border-primary block rounded-[50%] shrink-0 overflow-hidden bg-color-002 shadow-[var(--clr-6)_0px_0px_15px_0px]" data-cid="n5">
-                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n6" data-component="image" alt="Pawan Games" src="/assets/cloned/images/03420b094205.png" />
+                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n6" data-component="image" alt="Chari Jackpot" src="/assets/cloned/images/03420b094205.png" />
               </div>
               <div className="flex flex-col" data-cid="n7">
                 <span className="block text-color-004 [font-family:Outfit,_'Russo_One',_sans-serif] text-[1.1875rem] font-black leading-[1.3125rem] tracking-[0.58px] whitespace-nowrap text-nowrap max-md:text-[0.9375rem] max-md:leading-[1.0625rem] max-md:tracking-[0.46px]" data-cid="n8">
-                  {"PAWAN "}
+                  {"CHARI "}
                   <span className="inline-block [background-clip:text] [-webkit-background-clip:text] [-webkit-text-fill-color:var(--clr-8)]" style={{ backgroundImage: "linear-gradient(135deg, var(--clr-20) 0%, var(--primary) 50%, var(--clr-21) 100%)" }} data-cid="n9">
-                    GAMES
+                    JACKPOT
                   </span>
                 </span>
                 <div className="flex items-center gap-[0.35rem] text-muted-foreground text-[0.625rem] leading-[0.8125rem]" data-cid="n10">
@@ -87,7 +87,7 @@ export default function Page() {
             </span>
             <h1 className="block mt-[0.4rem] mb-[0.8rem] [font-family:Outfit,_'Russo_One',_sans-serif] text-[2.375rem] font-black leading-12 tracking-[1.54px] uppercase" data-cid="n48" data-component="heading">
               <span className="inline-block [background-clip:text] [-webkit-background-clip:text] [-webkit-text-fill-color:var(--clr-8)]" style={{ backgroundImage: "linear-gradient(135deg, var(--clr-20) 0%, var(--primary) 50%, var(--clr-21) 100%)" }} data-cid="n49">
-                CONTACT PAWAN GAMES
+                CONTACT CHARI JACKPOT
               </span>
               {" — "}
               <span className="inline-block [background-clip:text] [-webkit-background-clip:text] [-webkit-text-fill-color:var(--clr-8)]" style={{ backgroundImage: "linear-gradient(135deg, var(--clr-61) 0%, var(--color-020) 50%, var(--clr-56) 100%)" }} data-cid="n50">
@@ -112,7 +112,7 @@ export default function Page() {
                 </div>
               </div>
               <p className="block mb-5 flex-1 text-color-003 text-sm leading-[1.4375rem]" data-cid="n59">
-                Log in to your Pawan Games account to open an instant 1-on-1 live chat session with our support team for coin loads, bonus claims, and payout checks.
+                Log in to your Chari Jackpot account to open an instant 1-on-1 live chat session with our support team for coin loads, bonus claims, and payout checks.
               </p>
               <a className="flex p-[0.85rem] rounded-xl justify-center items-center gap-[0.6rem] text-color-002 [font-family:Outfit,_'Russo_One',_sans-serif] font-extrabold tracking-[0.64px] text-center uppercase shadow-[var(--clr-6)_0px_0px_20px_0px] cursor-pointer" style={{ backgroundImage: "linear-gradient(135deg, var(--clr-12) 0%, var(--clr-13) 100%)" }} data-cid="n60" data-component="link" href="/?action=login">
                 {"LOGIN & OPEN LIVE CHAT"}
@@ -125,14 +125,14 @@ export default function Page() {
                     {"Account & Verification"}
                   </h2>
                   <span className="inline text-color-044 text-[0.8125rem] font-bold leading-[0.9375rem]" data-cid="n65">
-                    verified@pawangames.com
+                    verified@charijackpot.com
                   </span>
                 </div>
               </div>
               <p className="block mb-5 flex-1 text-color-003 text-sm leading-[1.4375rem]" data-cid="n66">
                 Email our verification and compliance department for account recovery, Cash App payment tag updates, identity auditing, or cashout verification.
               </p>
-              <a className="border border-solid border-surface-2 flex p-[0.85rem] rounded-xl justify-center items-center gap-2 text-color-004 [font-family:Outfit,_'Russo_One',_sans-serif] font-bold text-center bg-surface cursor-pointer" data-cid="n67" data-component="button" href="mailto:verified@pawangames.com">
+              <a className="border border-solid border-surface-2 flex p-[0.85rem] rounded-xl justify-center items-center gap-2 text-color-004 [font-family:Outfit,_'Russo_One',_sans-serif] font-bold text-center bg-surface cursor-pointer" data-cid="n67" data-component="button" href="mailto:verified@charijackpot.com">
                 EMAIL VERIFIED DESK
               </a>
             </div>
@@ -144,14 +144,14 @@ export default function Page() {
                     {"Promotions & Bonuses"}
                   </h2>
                   <span className="inline text-color-015 text-[0.8125rem] font-bold leading-[0.9375rem]" data-cid="n73">
-                    promos@pawangames.com
+                    promos@charijackpot.com
                   </span>
                 </div>
               </div>
               <p className="block mb-5 flex-1 text-color-003 text-sm leading-[1.4375rem]" data-cid="n74">
                 Contact our promotions desk for special match bonuses, $3 freeplay signup bonus claims, VIP rewards, and affiliate partner inquiries.
               </p>
-              <a className="border border-solid border-surface-2 flex p-[0.85rem] rounded-xl justify-center items-center gap-2 text-color-004 [font-family:Outfit,_'Russo_One',_sans-serif] font-bold text-center bg-surface cursor-pointer" data-cid="n75" data-component="button" href="mailto:promos@pawangames.com">
+              <a className="border border-solid border-surface-2 flex p-[0.85rem] rounded-xl justify-center items-center gap-2 text-color-004 [font-family:Outfit,_'Russo_One',_sans-serif] font-bold text-center bg-surface cursor-pointer" data-cid="n75" data-component="button" href="mailto:promos@charijackpot.com">
                 EMAIL PROMOTIONS DESK
               </a>
             </div>
@@ -163,7 +163,7 @@ export default function Page() {
                     Official Facebook Community
                   </h2>
                   <span className="inline text-color-027 text-[0.8125rem] font-bold leading-[0.9375rem]" data-cid="n81">
-                    Pawan Games Facebook Page
+                    Chari Jackpot Facebook Page
                   </span>
                 </div>
               </div>
@@ -181,7 +181,7 @@ export default function Page() {
               {"24/7 Dedicated Support for GameVault 777 & Juwa Players"}
             </h2>
             <p className="h-[84.7px] block mb-5 text-color-001 text-base leading-[1.75rem] max-md:h-[282.3px] md:max-lg:h-[7.0625rem]" data-cid="n87">
-              {"At Pawan Games, player satisfaction and security are our top priorities. Whether you are playing "}
+              {"At Chari Jackpot, player satisfaction and security are our top priorities. Whether you are playing "}
               <strong className="inline font-bold" data-cid="n88">
                 GameVault 777 online, Juwa 777, Vegas Sweeps, Orion Stars, or Ultra Panda
               </strong>
@@ -209,7 +209,7 @@ export default function Page() {
                 </strong>
                 {" Replies sent to "}
                 <code className="inline [font-family:monospace]" data-cid="n97">
-                  verified@pawangames.com
+                  verified@charijackpot.com
                 </code>
                 {" within 15 to 30 minutes."}
               </li>
@@ -228,10 +228,10 @@ export default function Page() {
             <div className="flex flex-col gap-5" data-cid="n102">
               <div className="border-b border-solid border-b-border block pb-4" data-cid="n103">
                 <h3 className="block mb-[0.4rem] text-color-004 [font-family:Outfit,_'Russo_One',_sans-serif] text-[1.0625rem] font-bold leading-[1.3125rem] tracking-[0.34px]" data-cid="n104" data-component="heading">
-                  Q: How fast does Pawan Games support respond to inquiries?
+                  Q: How fast does Chari Jackpot support respond to inquiries?
                 </h3>
                 <p className="block text-color-001 text-[0.9375rem] leading-[1.5rem]" data-cid="n105">
-                  Our live lobby chat desk boasts an average response time of under 5 minutes 24/7/365. Email inquiries sent to verified@pawangames.com or promos@pawangames.com are responded to within 15 to 30 minutes.
+                  Our live lobby chat desk boasts an average response time of under 5 minutes 24/7/365. Email inquiries sent to verified@charijackpot.com or promos@charijackpot.com are responded to within 15 to 30 minutes.
                 </p>
               </div>
               <div className="border-b border-solid border-b-border block pb-4" data-cid="n106">
@@ -247,7 +247,7 @@ export default function Page() {
                   Q: How do I verify my account for 24/7 instant cashout redemptions?
                 </h3>
                 <p className="block text-color-001 text-[0.9375rem] leading-[1.5rem]" data-cid="n111">
-                  Send your player ID and payment tag (Cash App, Venmo, Zelle, or Crypto wallet) to verified@pawangames.com or directly to live support in your lobby for immediate audit and approval.
+                  Send your player ID and payment tag (Cash App, Venmo, Zelle, or Crypto wallet) to verified@charijackpot.com or directly to live support in your lobby for immediate audit and approval.
                 </p>
               </div>
               <div className="block pb-4" data-cid="n112">

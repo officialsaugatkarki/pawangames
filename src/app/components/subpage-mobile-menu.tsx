@@ -39,8 +39,8 @@ export default function SubpageMobileMenu() {
           <div className="fixed top-0 right-0 bottom-0 w-72 max-w-[85vw] bg-[#060916] border-l border-border p-5 flex flex-col gap-4 z-10 overflow-y-auto shadow-2xl">
             <div className="flex items-center justify-between pb-3 border-b border-border">
               <span className="font-black text-base [font-family:Outfit,_sans-serif] text-color-004">
-                {"PAWAN "}
-                <span className="text-primary">GAMES</span>
+                {"CHARI "}
+                <span className="text-primary">JACKPOT</span>
               </span>
               <button
                 type="button"

@@ -13,7 +13,7 @@ const INITIAL_MESSAGES: ChatMessage[] = [
   {
     id: 1,
     sender: "agent",
-    text: "Welcome to Pawan Games 24/7 Support! How can we help with Freeplay, Deposits, or Cashouts today?",
+    text: "Welcome to Chari Jackpot 24/7 Support! How can we help with Freeplay, Deposits, or Cashouts today?",
     time: "Just now",
   },
 ];
@@ -33,8 +33,8 @@ export default function LiveChatWidget() {
 
   useEffect(() => {
     const handleOpen = () => setOpen(true);
-    window.addEventListener("pawan:open-chat", handleOpen);
-    return () => window.removeEventListener("pawan:open-chat", handleOpen);
+    window.addEventListener("chari:open-chat", handleOpen);
+    return () => window.removeEventListener("chari:open-chat", handleOpen);
   }, []);
 
   const sendReply = (text: string) => {
@@ -43,7 +43,7 @@ export default function LiveChatWidget() {
     const now = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
     const userMsg: ChatMessage = { id: Date.now(), sender: "user", text: trimmed, time: now };
 
-    let reply = "Thanks for reaching out! A Pawan Games desk agent is reviewing your request and will reply within 5 minutes.";
+    let reply = "Thanks for reaching out! A Chari Jackpot desk agent is reviewing your request and will reply within 5 minutes.";
     const lower = trimmed.toLowerCase();
     if (lower.includes("freeplay") || lower.includes("$3")) {
       reply = "To claim your $3.00 Freeplay signup bonus, open the Freeplay tab or click 'Claim $3.00 Freeplay' in the sidebar and select your preferred game platform.";
@@ -83,14 +83,14 @@ export default function LiveChatWidget() {
         <div
           className="fixed bottom-20 right-6 z-[100000] w-[22rem] max-w-[calc(100vw-2rem)] max-lg:bottom-16 max-lg:right-4 rounded-2xl border border-primary/40 bg-[#070b19] text-color-004 shadow-[0_16px_48px_rgba(0,0,0,0.85)] overflow-hidden flex flex-col"
           role="dialog"
-          aria-label="Pawan Games 24/7 Live Support"
+          aria-label="Chari Jackpot 24/7 Live Support"
         >
           <div className="flex items-center justify-between px-4 py-3 border-b border-border bg-[#0c1228]">
             <div className="flex items-center gap-2.5">
               <span className="w-2.5 h-2.5 rounded-full bg-color-006 shadow-[0_0_8px_var(--color-006)]" />
               <div>
                 <div className="text-sm font-black [font-family:Outfit,_sans-serif] tracking-wide">
-                  PAWAN GAMES SUPPORT
+                  CHARI JACKPOT SUPPORT
                 </div>
                 <div className="text-[11px] text-color-006 font-semibold">
                   Online 24/7 • Avg reply &lt; 5 min

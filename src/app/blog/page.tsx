@@ -23,11 +23,11 @@ const Tile_data = [
     { label: "Gaming Strategies" }
 ];
 const MediaCard_data = [
-    { alt: "Best Sweepstakes Casinos with Fast Cash App & Zelle Cashouts (2026 Guide)", imgSrc: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7", text: "Cashout & Payment", text2: "October 1, 2026 • 5 min read", title: "Best Sweepstakes Casinos with Fast Cash App & Zelle Cashouts (2026 Guide)", description: "A comprehensive 2026 player guide exploring the fastest payout methods for online sweepstakes casinos. Compare Cash App, Zelle, Venmo, and Crypto cashout speeds, redemption rules, and learn how to claim your $3 freeplay registration bonus on Pawan Games." },
+    { alt: "Best Sweepstakes Casinos with Fast Cash App & Zelle Cashouts (2026 Guide)", imgSrc: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7", text: "Cashout & Payment", text2: "October 1, 2026 • 5 min read", title: "Best Sweepstakes Casinos with Fast Cash App & Zelle Cashouts (2026 Guide)", description: "A comprehensive 2026 player guide exploring the fastest payout methods for online sweepstakes casinos. Compare Cash App, Zelle, Venmo, and Crypto cashout speeds, redemption rules, and learn how to claim your $3 freeplay registration bonus on Chari Jackpot." },
     { alt: "How to Choose a Sweepstakes Game That Suits Your Playing Style", imgSrc: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7", text: "Sweepstakes Games", text2: "August 31, 2026 • 5 min read", title: "How to Choose a Sweepstakes Game That Suits Your Playing Style", description: "Learn how to choose a sweepstakes game that matches your playing style — from game type and pace to features, budget, and responsible play tips." },
-    { alt: "Top 7 Sweepstakes Games with Instant Cashouts in 2026 (GameVault, Juwa, Vegas Sweeps)", imgSrc: "/assets/cloned/images/3879fbbbc3c1.png", text: "Sweepstakes Games", text2: "August 24, 2026 • 6 min read", title: "Top 7 Sweepstakes Games with Instant Cashouts in 2026 (GameVault, Juwa, Vegas Sweeps)", description: "Discover the highest paying sweepstakes casino games in 2026. Learn how GameVault, Juwa, and Vegas Sweeps deliver instant cashouts on Pawan Games." },
-    { alt: "How to Claim Freeplay Bonuses & Cash Out Instantly on Pawan Games", imgSrc: "/assets/cloned/images/053139d5a578.jpg", text: "Freeplay & Bonuses", text2: "August 22, 2026 • 4 min read", title: "How to Claim Freeplay Bonuses & Cash Out Instantly on Pawan Games", description: "A step-by-step beginner guide to claiming $3 freeplay bonuses, loading funds, and cashing out instant winnings on Pawan Games." },
-    { alt: "Pawan Games APK Download & iOS App Installation Guide", imgSrc: "/assets/cloned/images/c5b68f9439ce.png", text: "App Guides", text2: "August 18, 2026 • 5 min read", title: "Pawan Games APK Download & iOS App Installation Guide", description: "Learn how to download the official Pawan Games Android APK and setup the iOS Progressive Web App (PWA) for 1-click mobile access." },
+    { alt: "Top 7 Sweepstakes Games with Instant Cashouts in 2026 (GameVault, Juwa, Vegas Sweeps)", imgSrc: "/assets/cloned/images/3879fbbbc3c1.png", text: "Sweepstakes Games", text2: "August 24, 2026 • 6 min read", title: "Top 7 Sweepstakes Games with Instant Cashouts in 2026 (GameVault, Juwa, Vegas Sweeps)", description: "Discover the highest paying sweepstakes casino games in 2026. Learn how GameVault, Juwa, and Vegas Sweeps deliver instant cashouts on Chari Jackpot." },
+    { alt: "How to Claim Freeplay Bonuses & Cash Out Instantly on Chari Jackpot", imgSrc: "/assets/cloned/images/053139d5a578.jpg", text: "Freeplay & Bonuses", text2: "August 22, 2026 • 4 min read", title: "How to Claim Freeplay Bonuses & Cash Out Instantly on Chari Jackpot", description: "A step-by-step beginner guide to claiming $3 freeplay bonuses, loading funds, and cashing out instant winnings on Chari Jackpot." },
+    { alt: "Chari Jackpot APK Download & iOS App Installation Guide", imgSrc: "/assets/cloned/images/c5b68f9439ce.png", text: "App Guides", text2: "August 18, 2026 • 5 min read", title: "Chari Jackpot APK Download & iOS App Installation Guide", description: "Learn how to download the official Chari Jackpot Android APK and setup the iOS Progressive Web App (PWA) for 1-click mobile access." },
     { alt: "Sweepstakes Casinos vs Traditional Online Gambling: Why Players Are Switching", imgSrc: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7", text: "Gaming Strategies", text2: "August 12, 2026 • 5 min read", title: "Sweepstakes Casinos vs Traditional Online Gambling: Why Players Are Switching", description: "Understand the legal, financial, and accessibility advantages of online sweepstakes gaming over traditional offshore casinos." }
 ];
 const NavLink_cids: string[][] = [
@@ -107,13 +107,13 @@ export default function Page() {
           <div className="h-9.5 flex max-w-310 mx-auto justify-between items-center gap-3" data-cid="n3">
             <a className="h-9.5 flex items-center shrink-0 gap-[0.6rem] text-color-010 cursor-pointer" data-cid="n4" data-component="link" href="/">
               <div className="w-9.5 h-9.5 border-2 border-solid border-primary block rounded-[50%] shrink-0 overflow-hidden bg-color-002 shadow-[var(--clr-6)_0px_0px_15px_0px]" data-cid="n5">
-                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n6" data-component="image" alt="Pawan Games" src="/assets/cloned/images/03420b094205.png" />
+                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n6" data-component="image" alt="Chari Jackpot" src="/assets/cloned/images/03420b094205.png" />
               </div>
               <div className="flex flex-col" data-cid="n7">
                 <span className="block text-color-004 [font-family:Outfit,_'Russo_One',_sans-serif] text-[1.1875rem] font-black leading-[1.3125rem] tracking-[0.58px] whitespace-nowrap text-nowrap max-md:text-[0.9375rem] max-md:leading-[1.0625rem] max-md:tracking-[0.46px]" data-cid="n8">
-                  {"PAWAN "}
+                  {"CHARI "}
                   <span className="inline-block [background-clip:text] [-webkit-background-clip:text] [-webkit-text-fill-color:var(--clr-8)]" style={{ backgroundImage: "linear-gradient(135deg, var(--clr-20) 0%, var(--primary) 50%, var(--clr-21) 100%)" }} data-cid="n9">
-                    GAMES
+                    JACKPOT
                   </span>
                 </span>
                 <div className="flex items-center gap-[0.35rem] text-muted-foreground text-[0.625rem] leading-[0.8125rem]" data-cid="n10">
@@ -155,7 +155,7 @@ export default function Page() {
         <div className="block max-w-270 mx-auto pt-8 px-5" data-cid="n45">
           <section className="block mb-10 text-center" data-cid="n46">
             <span className="inline text-primary text-sm font-extrabold leading-4 tracking-[1.36px] uppercase" data-cid="n47">
-              PAWAN GAMES GAMING BLOG
+              CHARI JACKPOT GAMING BLOG
             </span>
             <h1 className="block mt-[0.4rem] mb-[0.8rem] [font-family:Outfit,_'Russo_One',_sans-serif] text-[2.375rem] font-black leading-12 tracking-[1.54px] uppercase" data-cid="n48" data-component="heading">
               <span className="inline-block [background-clip:text] [-webkit-background-clip:text] [-webkit-text-fill-color:var(--clr-8)]" style={{ backgroundImage: "linear-gradient(135deg, var(--clr-20) 0%, var(--primary) 50%, var(--clr-21) 100%)" }} data-cid="n49">
@@ -210,7 +210,7 @@ export default function Page() {
                   {"Best Sweepstakes Casinos with Fast Cash App & Zelle Cashouts (2026 Guide)"}
                 </h2>
                 <p className="block mb-5 text-color-036 text-[0.9375rem] leading-[1.5rem]" data-cid="n70">
-                  A comprehensive 2026 player guide exploring the fastest payout methods for online sweepstakes casinos. Compare Cash App, Zelle, Venmo, and Crypto cashout speeds, redemption rules, and learn how to claim your $3 freeplay registration bonus on Pawan Games.
+                  A comprehensive 2026 player guide exploring the fastest payout methods for online sweepstakes casinos. Compare Cash App, Zelle, Venmo, and Crypto cashout speeds, redemption rules, and learn how to claim your $3 freeplay registration bonus on Chari Jackpot.
                 </p>
                 <a className="w-[218.9px] h-11 flex py-3 px-6 rounded-xl justify-center items-center gap-[0.6rem] text-color-002 [font-family:Outfit,_'Russo_One',_sans-serif] font-extrabold tracking-[0.64px] text-center uppercase shadow-[var(--clr-6)_0px_0px_20px_0px] cursor-pointer" style={{ backgroundImage: "linear-gradient(135deg, var(--clr-12) 0%, var(--clr-13) 100%)" }} data-cid="n71" data-component="link" href="/blog/best-sweepstakes-casinos-fast-cash-app-zelle-cashouts">
                   Read Full Guide →
@@ -233,7 +233,7 @@ export default function Page() {
               Claim $3 Freeplay Bonus Today
             </h2>
             <p className="block max-w-150 mb-6 mx-auto text-color-001 text-[0.9375rem] leading-[1.5rem]" data-cid="n137">
-              Ready to test your skill on GameVault or Juwa? Register now on Pawan Games and request your $3 freeplay signup bonus instantly!
+              Ready to test your skill on GameVault or Juwa? Register now on Chari Jackpot and request your $3 freeplay signup bonus instantly!
             </p>
             <a className="inline-flex py-[0.85rem] px-8 rounded-xl justify-center items-center gap-[0.6rem] text-color-002 [font-family:Outfit,_'Russo_One',_sans-serif] font-extrabold tracking-[0.64px] uppercase shadow-[var(--clr-6)_0px_0px_20px_0px] cursor-pointer" style={{ backgroundImage: "linear-gradient(135deg, var(--clr-12) 0%, var(--clr-13) 100%)" }} data-cid="n138" data-component="link" href="/?action=signup">
               {"REGISTER & CLAIM FREEPLAY"}

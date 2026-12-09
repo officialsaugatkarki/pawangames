@@ -21,9 +21,9 @@ const ListRow_data = [
     { text: "Tap ", text2: "Add", text3: " in top right — launch full screen anytime!" }
 ];
 const FeatureCard_data = [
-    { title: "Q: Is the Pawan Games sweepstakes casino APK download safe for Android?", description: "Yes, our release APK (pawan-games.apk) is compiled release-signed and scanned for security. You can download it directly from our official server with zero third-party adware." },
-    { title: "Q: How do I install Unknown Sources APKs on Android mobile phones?", description: "When downloading pawan-games.apk, Chrome will prompt you to allow installations from unknown sources. Tap Settings on the prompt and toggle \"Allow from this source\", then tap Install." },
-    { title: "Q: Can I play GameVault 777 and Juwa 777 on iPhone (iOS)?", description: "Yes! On iOS, open pawangames.com in Safari, tap Share, select \"Add to Home Screen\", and tap Add. You get a 1-tap full-screen Progressive Web App experience with Web Push notification support." },
+    { title: "Q: Is the Chari Jackpot sweepstakes casino APK download safe for Android?", description: "Yes, our release APK (chari-jackpot.apk) is compiled release-signed and scanned for security. You can download it directly from our official server with zero third-party adware." },
+    { title: "Q: How do I install Unknown Sources APKs on Android mobile phones?", description: "When downloading chari-jackpot.apk, Chrome will prompt you to allow installations from unknown sources. Tap Settings on the prompt and toggle \"Allow from this source\", then tap Install." },
+    { title: "Q: Can I play GameVault 777 and Juwa 777 on iPhone (iOS)?", description: "Yes! On iOS, open charijackpot.com in Safari, tap Share, select \"Add to Home Screen\", and tap Add. You get a 1-tap full-screen Progressive Web App experience with Web Push notification support." },
     { title: "Q: Do I get the $3 signup freeplay bonus when registering on mobile app?", description: "Yes! Whether registering through our Android APK or iOS Web App, all new mobile players instantly qualify for the $3 freeplay signup bonus." }
 ];
 const NavLink_cids: string[][] = [
@@ -70,13 +70,13 @@ export default function Page() {
           <div className="h-9.5 flex max-w-310 mx-auto justify-between items-center gap-3" data-cid="n3">
             <a className="h-9.5 flex items-center shrink-0 gap-[0.6rem] text-color-010 cursor-pointer" data-cid="n4" data-component="link" href="/">
               <div className="w-9.5 h-9.5 border-2 border-solid border-primary block rounded-[50%] shrink-0 overflow-hidden bg-color-002 shadow-[var(--clr-6)_0px_0px_15px_0px]" data-cid="n5">
-                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n6" data-component="image" alt="Pawan Games" src="/assets/cloned/images/03420b094205.png" />
+                <img className="w-full h-8.5 inline overflow-clip object-contain" data-cid="n6" data-component="image" alt="Chari Jackpot" src="/assets/cloned/images/03420b094205.png" />
               </div>
               <div className="flex flex-col" data-cid="n7">
                 <span className="block text-color-004 [font-family:Outfit,_'Russo_One',_sans-serif] text-[1.1875rem] font-black leading-[1.3125rem] tracking-[0.58px] whitespace-nowrap text-nowrap max-md:text-[0.9375rem] max-md:leading-[1.0625rem] max-md:tracking-[0.46px]" data-cid="n8">
-                  {"PAWAN "}
+                  {"CHARI "}
                   <span className="inline-block [background-clip:text] [-webkit-background-clip:text] [-webkit-text-fill-color:var(--clr-8)]" style={{ backgroundImage: "linear-gradient(135deg, var(--clr-20) 0%, var(--primary) 50%, var(--clr-21) 100%)" }} data-cid="n9">
-                    GAMES
+                    JACKPOT
                   </span>
                 </span>
                 <div className="flex items-center gap-[0.35rem] text-muted-foreground text-[0.625rem] leading-[0.8125rem]" data-cid="n10">
@@ -157,7 +157,7 @@ export default function Page() {
                 <li className="h-[3.0625rem] list-item" data-cid="n62">
                   {"When prompted by Android, allow download of "}
                   <code className="inline [font-family:monospace]" data-cid="n63">
-                    pawan-games.apk
+                    chari-jackpot.apk
                   </code>
                   .
                 </li>
@@ -165,7 +165,7 @@ export default function Page() {
                   Enable "Install from Unknown Sources" if requested by Chrome.
                 </li>
                 <li className="list-item" data-cid="n65">
-                  Tap Install and launch Pawan Games from your app drawer.
+                  Tap Install and launch Chari Jackpot from your app drawer.
                 </li>
               </ol>
               <button
@@ -181,10 +181,10 @@ export default function Page() {
               </button>
               {apkRequested && (
                 <div className="mt-3 p-3 rounded-xl border border-primary/40 bg-color-014 text-xs text-primary font-semibold">
-                  Pawan Games Android APK link is issued via our 24/7 Support Desk.{" "}
+                  Chari Jackpot Android APK link is issued via our 24/7 Support Desk.{" "}
                   <button
                     type="button"
-                    onClick={() => window.dispatchEvent(new Event("pawan:open-chat"))}
+                    onClick={() => window.dispatchEvent(new Event("chari:open-chat"))}
                     className="underline font-black cursor-pointer"
                   >
                     Open Live Chat
@@ -209,7 +209,7 @@ export default function Page() {
                 <li className="h-[24.5px] list-item max-lg:h-[3.0625rem]" data-cid="n75">
                   {"Open "}
                   <code className="inline [font-family:monospace]" data-cid="n76">
-                    pawangames.com
+                    charijackpot.com
                   </code>
                   {" in Safari on your iPhone."}
                 </li>
