@@ -19,13 +19,13 @@ const Tile_data = [
 ];
 const Tile2_data = [
     { text: "dav***77", text2: "+$320.00", text3: "Juwa", text4: "11m ago" },
-    { text: "ale***43", text2: "+$95.00", text3: "Game Vault", text4: "14m ago" },
-    { text: "ric***08", text2: "+$180.00", text3: "Ultra Panda", text4: "18m ago" },
-    { text: "chr***84", text2: "+$60.00", text3: "Golden Dragon", text4: "21m ago" },
-    { text: "kat***25", text2: "+$410.00", text3: "V-Power", text4: "24m ago" },
-    { text: "ste***66", text2: "+$115.00", text3: "Kraken", text4: "27m ago" },
-    { text: "mar***19", text2: "+$240.00", text3: "Fire Kirin", text4: "31m ago" },
-    { text: "tia***92", text2: "+$154.00", text3: "Orion Star", text4: "35m ago" },
+    { text: "ale***43", text2: "+$95.00", text3: "Gamevault", text4: "14m ago" },
+    { text: "ric***08", text2: "+$180.00", text3: "River Sweeps", text4: "18m ago" },
+    { text: "chr***84", text2: "+$60.00", text3: "Yolo", text4: "21m ago" },
+    { text: "kat***25", text2: "+$410.00", text3: "Vegas Sweeps", text4: "24m ago" },
+    { text: "ste***66", text2: "+$115.00", text3: "Pandamaster", text4: "27m ago" },
+    { text: "mar***19", text2: "+$240.00", text3: "Firekirin", text4: "31m ago" },
+    { text: "tia***92", text2: "+$154.00", text3: "Orionstar", text4: "35m ago" },
     { text: "jos***51", text2: "+$310.00", text3: "Milkyway", text4: "42m ago" }
 ];
 const Tile3_data = [
@@ -34,24 +34,18 @@ const Tile3_data = [
     { imgSrc: "/assets/cloned/images/57eec32d865f.jpg" }
 ];
 const MediaCard_data = [
-    { alt: "Fire Kirin", imgSrc: "/assets/cloned/images/c28cefebe4a2.png", text: "hot", title: "Fire Kirin" },
-    { alt: "JUWA", imgSrc: "/assets/cloned/images/b04513886a51.png", text: "hot", title: "JUWA" },
-    { alt: "Game Vault", imgSrc: "/assets/cloned/images/16c4699af62a.png", text: "hot", title: "Game Vault" },
-    { alt: "Vblink", imgSrc: "/assets/cloned/images/d343bad7dd4c.png", text: "hot", title: "Vblink" },
-    { alt: "Orion Star", imgSrc: "/assets/cloned/images/8d509013e9d7.png", text: "hot", title: "Orion Star" },
+    { alt: "River Sweeps", imgSrc: "/assets/cloned/images/a02da7841133.png", text: "hot", title: "River Sweeps" },
+    { alt: "Orionstar", imgSrc: "/assets/cloned/images/8d509013e9d7.png", text: "hot", title: "Orionstar" },
+    { alt: "Juwa", imgSrc: "/assets/cloned/images/b04513886a51.png", text: "hot", title: "Juwa" },
+    { alt: "Juwa 2.0", imgSrc: "/assets/games/juwa-2.jpg", text: "new", title: "Juwa 2.0" },
+    { alt: "Firekirin", imgSrc: "/assets/cloned/images/c28cefebe4a2.png", text: "hot", title: "Firekirin" },
+    { alt: "Gamevault", imgSrc: "/assets/cloned/images/16c4699af62a.png", text: "hot", title: "Gamevault" },
+    { alt: "Yolo", imgSrc: "/assets/games/yolo.jpg", text: "new", title: "Yolo" },
+    { alt: "Gameroom", imgSrc: "/assets/cloned/images/436d448fde68.png", text: "hot", title: "Gameroom" },
     { alt: "Milkyway", imgSrc: "/assets/cloned/images/4997cdcd712c.png", text: "hot", title: "Milkyway" },
-    { alt: "Mafia 777", imgSrc: "/assets/cloned/images/f6b316e9c098.png", text: "new", title: "Mafia 777" },
-    { alt: "Game Room", imgSrc: "/assets/cloned/images/436d448fde68.png", text: "hot", title: "Game Room" },
-    { alt: "Cash Master", imgSrc: "/assets/cloned/images/43efa7d72f2c.png", text: "new", title: "Cash Master" },
-    { alt: "Moolah", imgSrc: "/assets/cloned/images/e027e940150e.png", text: "new", title: "Moolah" },
-    { alt: "𝗛igh 𝗦treak", imgSrc: "/assets/cloned/images/aed8629385d3.png", text: "new", title: "𝗛igh 𝗦treak" },
-    { alt: "𝗖ash 𝗙renzy", imgSrc: "/assets/cloned/images/44bb47635f22.png", text: "new", title: "𝗖ash 𝗙renzy" },
-    { alt: "Panda Master", imgSrc: "/assets/cloned/images/b349a524d76f.png", text: "new", title: "Panda Master" },
-    { alt: "Cash Machine", imgSrc: "/assets/cloned/images/bca32ab4a039.png", text: "new", title: "Cash Machine" },
-    { alt: "MEGA SPIN", imgSrc: "/assets/cloned/images/d07d84a1e00e.png", text: "new", title: "MEGA SPIN" },
-    { alt: "Lucky Stars", imgSrc: "/assets/cloned/images/358cb58d639e.png", text: "new", title: "Lucky Stars" },
-    { alt: "High Stakes", imgSrc: "/assets/cloned/images/674eab0120db.png", text: "new", title: "High Stakes" },
-    { alt: "River Sweeps", imgSrc: "/assets/cloned/images/a02da7841133.png", text: "new", title: "River Sweeps" }
+    { alt: "Vegas Sweeps", imgSrc: "/assets/games/vegas-sweeps.jpg", text: "hot", title: "Vegas Sweeps" },
+    { alt: "Pandamaster", imgSrc: "/assets/cloned/images/b349a524d76f.png", text: "new", title: "Pandamaster" },
+    { alt: "Cash Machine", imgSrc: "/assets/cloned/images/bca32ab4a039.png", text: "new", title: "Cash Machine" }
 ];
 const HERO_SLIDES = [
     {
@@ -71,15 +65,15 @@ const HERO_SLIDES = [
     {
         badge: "NO DEPOSIT NEEDED",
         title: "🎁 CLAIM $3.00 FREEPLAY",
-        subtitle: "Try Fire Kirin, Juwa, or Game Vault risk-free with instant signup bonus credits.",
+        subtitle: "Try Firekirin, Juwa, or Gamevault risk-free with instant signup bonus credits.",
         cta: " CLAIM BONUS",
         modal: "freeplay" as ModalKind,
     },
 ];
 const INITIAL_TRANSACTIONS: LedgerEntry[] = [
     { id: "TX-1042", type: "Deposit", game: "Juwa", amount: "+$50.00", method: "Cash App", status: "Completed", time: "Today, 10:15 AM" },
-    { id: "CO-1041", type: "Cashout", game: "Game Vault", amount: "$180.00", method: "Zelle", status: "Paid", time: "Today, 09:42 AM" },
-    { id: "FP-1039", type: "Freeplay", game: "Fire Kirin", amount: "+$3.00", method: "Signup Freeplay", status: "Approved", time: "Yesterday" },
+    { id: "CO-1041", type: "Cashout", game: "Gamevault", amount: "$180.00", method: "Zelle", status: "Paid", time: "Today, 09:42 AM" },
+    { id: "FP-1039", type: "Freeplay", game: "Firekirin", amount: "+$3.00", method: "Signup Freeplay", status: "Approved", time: "Yesterday" },
 ];
 const Tile4_data = [
     {
@@ -183,12 +177,6 @@ const MediaCard_styles = [
     {  },
     {  },
     {  },
-    {  },
-    {  },
-    {  },
-    {  },
-    { className: "h-[16.375rem] max-md:h-[218.3px] md:max-lg:h-[16.8625rem]", className2: "h-[108.5px] max-md:h-[6.3rem]", className3: "h-[37.3px] max-md:h-[34.5px]", className4: "h-5 max-md:h-[17.3px]" },
-    { className: "h-[16.375rem] max-md:h-[218.3px] md:max-lg:h-[16.8625rem]", className2: "h-[108.5px] max-md:h-[6.3rem]", className3: "h-[37.3px] max-md:h-[34.5px]", className4: "h-5 max-md:h-[17.3px]" },
     {  },
     {  },
     {  },
