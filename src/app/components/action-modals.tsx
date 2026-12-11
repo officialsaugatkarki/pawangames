@@ -428,8 +428,7 @@ export default function ActionModals({
                   readOnly
                   value="https://charijackpot.com/?ref=CHARIVIP"
                   className="flex-1 bg-transparent text-xs text-color-020 font-mono focus:outline-none"
-                />
-                <button
+                />                <button
                   type="button"
                   onClick={handleCopyReferral}
                   className="px-3 py-1.5 rounded-lg bg-color-020 text-color-002 text-xs font-black uppercase cursor-pointer"
@@ -467,8 +466,8 @@ export default function ActionModals({
           {activeModal === "offers" && (
             <div className="space-y-3">
               {[
-                { title: "🎄 Santa 150% Deposit Match", desc: "Instant 150% match on $20+ loads today." },
-                { title: "🎁 200% First-Time Match Bonus", desc: "Double your starting coins on any first deposit." },
+                { title: "🎄 Santa 60% Deposit Match", desc: "Instant 60% match on $20+ loads today." },
+                { title: "🎁 100% First-Time Match Bonus", desc: "Double your starting coins on any first deposit." },
                 { title: "⚡ $3.00 No-Deposit Freeplay", desc: "Try Fire Kirin, Juwa, or Game Vault risk-free." },
               ].map((offer) => (
                 <div

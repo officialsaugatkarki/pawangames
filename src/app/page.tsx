@@ -75,28 +75,30 @@ const INITIAL_TRANSACTIONS: LedgerEntry[] = [
     { id: "CO-1041", type: "Cashout", game: "Gamevault", amount: "$180.00", method: "Zelle", status: "Paid", time: "Today, 09:42 AM" },
     { id: "FP-1039", type: "Freeplay", game: "Firekirin", amount: "+$3.00", method: "Signup Freeplay", status: "Approved", time: "Yesterday" },
 ];
+
 const Tile4_data = [
     {
-        label: "DEPOSIT & COIN LOADING RULES",
-        label2: "Minimum $5.00 deposit, payment receipt & 200% match bonus",
-        details: "Minimum deposit is $5.00 via Cash App, Zelle, Venmo, PayPal, or Crypto. Upload or confirm your payment tag/receipt in the Deposit modal for instant coin loading and eligible match bonuses.",
+        label: "MINIMUM CASHOUT RULE",
+        label2: "Minimum cashout is 4x your deposit amount",
+        details: "Players must reach a minimum cashout amount of 4 times their original deposit before requesting a withdrawal. For example, a $10 deposit requires a minimum cashout amount of $40.",
     },
     {
-        label: "DEPOSIT VS. MINIMUM CASHOUT RULES",
-        label2: "Deposit $5 to $50 requires 3x multiplier to cash out. No max limits on real deposits!",
-        details: "Deposits between $5 and $50 require a 3x playthrough multiplier before requesting a cashout. Real-money deposits carry no maximum cashout cap; standard payouts process in 5–15 minutes 24/7.",
+        label: "MAXIMUM CASHOUT RULE",
+        label2: "Maximum cashout is 11x your deposit amount",
+        details: "The maximum permitted cashout is 11 times the original deposit amount. Any amount exceeding this maximum cashout limit will be automatically removed by the system.",
     },
     {
-        label: "SIGNUP FREEPLAY & BONUS CASHOUT RULES",
-        label2: "$3.00 Freeplay, $30.00 max cashout & $10.00 deposit unlock / re-claim",
-        details: "New players get $3.00 Freeplay with no deposit required. Freeplay winnings have a $30.00 max cashout limit and can be unlocked with a $10.00 verification deposit.",
+        label: "MINIMUM DEPOSIT FOR BONUS",
+        label2: "$5 minimum deposit required to qualify for bonuses",
+        details: "Players must make a minimum deposit of $5 to be eligible for deposit bonuses. Deposits below $5 do not qualify for bonus rewards.",
     },
     {
-        label: "ACCOUNT SAFETY & FAIR PLAY RULES",
-        label2: "Single account policy, certified RNG & 24/7 player assistance",
-        details: "One account per player/household ensures fast automated payouts and bonus eligibility. All games run on certified RNG platforms with 24/7 human support.",
+        label: "MAXIMUM WINNINGS & AUTOMATIC LIMIT",
+        label2: "Winnings exceeding the maximum cashout limit will be wiped",
+        details: "Any winnings or balance exceeding the maximum permitted cashout limit of 11 times the original deposit will be automatically wiped by the system. Only amounts within the permitted cashout limit are eligible for withdrawal.",
     },
 ];
+
 const Tile5_data = [
     { label2: "Lobby" },
     { label2: "Deposit" },
